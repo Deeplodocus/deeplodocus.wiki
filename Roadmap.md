@@ -7,7 +7,8 @@
     - Define a network (Sequential and Functional) from a yaml file
 - Optimizer:
     - Add custom optmizers
-    - Get optimizer names through a dictionnary reading the 
+    - Get optimizer names through a dictionnary reading the content of `torch.optim`
+    - Include per-parameter option into the optimizer
 - UI
     - Preview of data transformation
     - Visualize the results in real-time
