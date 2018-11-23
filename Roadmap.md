@@ -6,13 +6,13 @@
 - Frontal Lobe
     - Define a network (Sequential and Functional) from a yaml file
 - Optimizer:
-    - Add custom optmizers
-    - Get optimizer names through a dictionnary reading the content of `torch.optim`
     - Include per-parameter option into the optimizer
 - UI
     - Preview of data transformation
     - Visualize the results in real-time
     - Design and save losses, metrics and networks from a form with python highlighting of the code
+- Callbacks
+    - Asynchronous callbacks
 
 
 
@@ -20,4 +20,4 @@
 - Backend
     - Check how TensorFlow 2.0 could be included into Deeplodocus
 - UI
-    - Define a network using block
+    - Define a network using blocks
