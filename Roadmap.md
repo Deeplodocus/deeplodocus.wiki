@@ -7,6 +7,7 @@
     - Define a network (Sequential and Functional) from a yaml file
 - Optimizer:
     - Include per-parameter option into the optimizer
+    - Include multiple optimizers training
 - UI
     - Preview of data transformation
     - Visualize the results in real-time
