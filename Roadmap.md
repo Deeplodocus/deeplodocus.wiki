@@ -1,6 +1,4 @@
 # Version 0.2.0
-- UI
-    - Generate config files from a tab
 
 # Version 0.3.0
 - Frontal Lobe
@@ -9,6 +7,7 @@
     - Include per-parameter option into the optimizer
     - Include multiple optimizers training
 - UI
+    - Generate config files from a tab
     - Preview of data transformation
     - Visualize the results in real-time
     - Design and save losses, metrics and networks from a form with python highlighting of the code
