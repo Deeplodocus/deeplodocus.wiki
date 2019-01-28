@@ -1,5 +1,9 @@
 # Version 0.2.0
-
+- Finish source and entry files
+- Finish loading, saving
+- Fix history
+- Test and tidy
+- Fix bugs and release
 # Version 0.3.0
 - Frontal Lobe
     - Define a network (Sequential and Functional) from a yaml file
