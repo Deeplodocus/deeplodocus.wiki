@@ -9,8 +9,8 @@
 - Fix history (A)
 - Test and tidy
 - Fix bugs and release
-- Output extractor (draft)
 # Version 0.3.0
+- Output extractor
 - Analyzer
     - Fix bugs in extractor
     - Implement analyzer
