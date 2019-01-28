@@ -5,6 +5,8 @@
 - Test and tidy
 - Fix bugs and release
 # Version 0.3.0
+- Flags
+    - Keywords 
 - Frontal Lobe
     - Define a network (Sequential and Functional) from a yaml file
 - Optimizer:
