@@ -7,6 +7,7 @@
     - Name
 - Load optimizer from checkpoint (S)
 - Fix history (A)
+- PyTorch Datasets (CIFAR /MNIST ...)?
 - Test and tidy
 - Fix bugs and release
 # Version 0.3.0
