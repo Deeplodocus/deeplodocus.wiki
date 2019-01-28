@@ -1,10 +1,15 @@
 # Version 0.2.0
+- Documentation
 - Finish source and entry files
 - Finish loading, saving
 - Fix history
 - Test and tidy
 - Fix bugs and release
+- Output extractor (draft)
 # Version 0.3.0
+- Analyzer
+    - Fix bugs in extractor
+    - Implement analyzer
 - Flags
     - Keywords 
 - Frontal Lobe
