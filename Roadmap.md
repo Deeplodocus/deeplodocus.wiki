@@ -1,8 +1,12 @@
 # Version 0.2.0
 - Documentation
-- Finish source and entry files
-- Finish loading, saving
-- Fix history
+- Finish source and entry files (A)
+- Finish loading, saving (S)
+    - Time
+    - Origin
+    - Name
+- Load optimizer from checkpoint (S)
+- Fix history (A)
 - Test and tidy
 - Fix bugs and release
 - Output extractor (draft)
