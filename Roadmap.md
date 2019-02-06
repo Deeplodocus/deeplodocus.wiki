@@ -6,7 +6,6 @@
     - Origin
     - Name
 - Load optimizer from checkpoint (S)
-- Fix history (A)
 - PyTorch Datasets (CIFAR /MNIST ...)?
 - Test and tidy
 - Fix bugs and release
