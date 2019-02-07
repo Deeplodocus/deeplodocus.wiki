@@ -1,11 +1,6 @@
 # Version 0.2.0
 - Documentation
 - Finish source and entry files (A)
-- Finish loading, saving (S)
-    - Time
-    - Origin
-    - Name
-- Load optimizer from checkpoint (S)
 - PyTorch Datasets (CIFAR /MNIST ...)?
 - Test and tidy
 - Fix bugs and release
