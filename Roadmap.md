@@ -1,6 +1,7 @@
 # Version 0.2.0
 - Documentation
 - Include premade Datasets (A)
+- Remove legacy Dataset
 - Test and tidy
 - Fix bugs and release
 
