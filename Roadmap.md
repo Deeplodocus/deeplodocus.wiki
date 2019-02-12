@@ -1,10 +1,11 @@
 # Version 0.2.0
 - Documentation
-- Finish source and entry files (A)
-- PyTorch Datasets (CIFAR /MNIST ...)?
+- Include premade Datasets (A)
 - Test and tidy
 - Fix bugs and release
+
 # Version 0.3.0
+- Extend source and entry files to new input systems(A)
 - Output extractor
 - Analyzer
     - Fix bugs in extractor
